@@ -1,4 +1,4 @@
-Triage Factory License 1.0
+Triage Factory License 2.0
 
 Software: Triage Factory.
 
@@ -8,23 +8,29 @@ By using the software, you agree to all of the terms and conditions below.
 
 Copyright License
 
-The licensor grants you a non-exclusive, royalty-free, worldwide, non-sublicensable, non-transferable license to use, copy, and prepare derivative works of the software, only for your own internal business purposes, and in each case subject to the limitations and conditions below. This license does not grant you the right to distribute the software, or to make the functionality of the software available to third parties, or to use portions of the software to build products that you provide to others, in each case either via distribution, or as a hosted or managed service, or otherwise.
+The licensor grants you a non-exclusive, royalty-free, worldwide, non-sublicensable, non-transferable license to install and use the software, and to make the copies of the software that installing, running, and backing it up require, only for your own personal use or your own internal business purposes, and in each case subject to the limitations and conditions below. This license does not grant you the right to distribute the software, or to make the functionality of the software available to third parties, or to use portions of the software to build products that you provide to others, in each case either via distribution, or as a hosted or managed service, or otherwise.
+
+The licensor makes the software available in executable form. This license does not grant you any right to the source code of the software.
 
 Limitations
 
 You may not provide the software to third parties as a hosted or managed service, where the service provides users with access to any substantial set of the features or functionality of the software.
 
+You may not modify the software or prepare derivative works of the software.
+
+You may not reverse engineer, decompile, or disassemble the software, or otherwise attempt to derive the source code of the software, except to the extent that applicable law allows you to do so despite this limitation.
+
 This software contains functionality for license verification or entitlement, such as use limitations (“License Key”). You may not move, change, disable, or circumvent the License Key, and you may not remove or obscure any functionality in the software that is protected by the License Key.
 
 You may not alter, remove, or obscure any licensing, copyright, or other notices of the licensor in the software. Any use of the licensor’s trademarks is subject to applicable law.
 
+Third-Party Components
+
+The software includes components that third parties make available under their own licenses. Those licenses, and not these terms, govern your use of those components, and nothing in these terms limits the rights their licenses give you.
+
 Patents
 
-The licensor grants you a license, under any patent claims the licensor can license, or becomes able to license, to make, have made, and use the software, in each case subject to the limitations and conditions in this license. This license does not cover any patent claims that you cause to be infringed by modifications or additions to the software. If you or your company make any written claim that the software infringes or contributes to infringement of any patent, your patent license for the software granted under these terms ends immediately. If your company makes such a claim, your patent license ends immediately for work on behalf of your company.
-
-Notices
-
-If you modify the software, you must include in any modified copies of the software prominent notices stating that you have modified the software.
+The licensor grants you a license, under any patent claims the licensor can license, or becomes able to license, to use the software, in each case subject to the limitations and conditions in this license. If you or your company make any written claim that the software infringes or contributes to infringement of any patent, your patent license for the software granted under these terms ends immediately. If your company makes such a claim, your patent license ends immediately for work on behalf of your company.
 
 No Other Rights
 
