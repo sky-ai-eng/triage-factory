@@ -9,7 +9,7 @@ This repository holds the releases and the issue tracker.
 ## Install
 
 ```bash
-brew tap sky-ai-eng/tap && brew install triagefactory && triagefactory
+brew install sky-ai-eng/tap/triagefactory && triagefactory
 ```
 
 Release archives, checksums and signatures are on the [releases page](https://github.com/sky-ai-eng/triage-factory/releases).
